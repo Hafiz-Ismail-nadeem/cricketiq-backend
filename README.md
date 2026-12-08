@@ -24,23 +24,7 @@ Machine-learning powered cricket analytics: forecast **runs, strike rate and bat
 
 ---
 
-## 📸 Preview
 
-> Replace these with your own screenshots. Create a `docs/` folder, drop the images in, and keep the file names below (or edit the paths).
-
-<div align="center">
-
-| Home | Predict |
-|:---:|:---:|
-| ![Home](docs/home.png) | ![Predict](docs/predict.png) |
-
-| Compare | Account |
-|:---:|:---:|
-| ![Compare](docs/compare.png) | ![Account](docs/account.png) |
-
-</div>
-
----
 
 ## ✨ Features
 
